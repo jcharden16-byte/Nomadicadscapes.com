@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nomadic Adscapes – Become an Advertiser</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      background: #f9fafb;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    header {
+      padding: 1.25rem 6vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.4rem;
+      letter-spacing: 0.05em;
+      color: #0f766e;
+    }
+    .logo span { color: #0f172a; }
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: #475569;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: #0f766e; }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 6vw 3rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 3vw, 2.4rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .lead {
+      font-size: 1.02rem;
+      color: #475569;
+      margin-bottom: 1.75rem;
+      max-width: 40rem;
+    }
+
+    .section {
+      background: white;
+      border-radius: 1.25rem;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .section h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .section p {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 0.5rem;
+    }
+
+    .section ul {
+      padding-left: 1.1rem;
+      font-size: 0.95rem;
+      color: #1e293b;
+    }
+
+    .section li {
+      margin-bottom: 0.35rem;
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem 1.25rem;
+      margin-top: 0.75rem;
+    }
+
+    label {
+      font-size: 0.85rem;
+      color: #475569;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.55rem 0.6rem;
+      border-radius: 0.6rem;
+      border: 1px solid #cbd5e1;
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    .btn {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 0.8rem 1.4rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      background: #0f766e;
+      color: white;
+      margin-top: 0.5rem;
+    }
+
+    .btn:hover {
+      background: #14b8a6;
+    }
+
+    small {
+      display: block;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      margin-top: 0.25rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      padding: 1.5rem 6vw 2rem;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 800px) {
+      nav a { margin-left: 0; margin-right: 1rem; }
+      header { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+      form { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Nomadic <span>Adscapes</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="campaigns.html">For Brands</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Become an advertiser with Nomadic Adscapes</h1>
+    <p class="lead">
+      If you own qualifying trucks or operate a wrap/sign shop, you can earn extra income
+      by joining campaigns and keeping branded vehicles on the road.
+    </p>
+
+    <section class="section">
+      <h2>Who this is for</h2>
+      <p>We currently work with:</p>
+      <ul>
+        <li>Truck owner-operators with box trucks or 18-wheelers in good condition.</li>
+        <li>Fleet owners with multiple vehicles and predictable routes.</li>
+        <li>Wrap/sign vendors with experience installing large-format vinyl on trucks.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>How you earn</h2>
+      <ul>
+        <li>Get matched with campaigns that fit your region and route patterns.</li>
+        <li>Visit a local approved vendor to install the wrap or signage.</li>
+        <li>Drive your normal routes and keep the ad clean and visible.</li>
+        <li>Provide mileage logs and occasional photos through the app/portal.</li>
+        <li>Get paid based on completed campaign milestones.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Apply to join the network</h2>
+      <p>Share a few details so we can see if you’re a good fit and what campaigns we should send your way.</p>
+
+      <!-- Demo form only; needs backend or no-code connection -->
+      <form>
+        <div>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" />
+        </div>
+
+        <div>
+          <label for="role">I am a...</label>
+          <select id="role" name="role">
+            <option value="">Select one</option>
+            <option>Truck owner-operator</option>
+            <option>Fleet owner</option>
+            <option>Wrap/sign vendor</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" />
+        </div>
+
+        <div>
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" />
+        </div>
+
+        <div>
+          <label for="city">Primary city / region</label>
+          <input id="city" name="city" type="text" placeholder="e.g. Atlanta, GA" />
+        </div>
+
+        <div>
+          <label for="vehicles"># of vehicles (if applicable)</label>
+          <input id="vehicles" name="vehicles" type="number" min="1" placeholder="1" />
+        </div>
+
+        <div class="full-width">
+          <label for="routes">What routes or areas do you typically cover?</label>
+          <textarea id="routes" name="routes" placeholder="Example: Metro Atlanta deliveries, I-75 corridor, regional routes in the Southeast, etc."></textarea>
+        </div>
+
+        <div class="full-width">
+          <label for="experience">Relevant experience</label>
+          <textarea id="experience" name="experience" placeholder="Tell us about your truck/fleet or wrap/sign shop experience."></textarea>
+        </div>
+
+        <div class="full-width">
+          <button class="btn" type="submit">Submit application</button>
+          <small>This is a demo form. Your developer can connect it to your email or database.</small>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    Nomadic Adscapes &copy; <span id="year"></span>. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nomadic Adscapes – Launch an Ad Campaign</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      background: #f9fafb;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    header {
+      padding: 1.25rem 6vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 1.4rem;
+      letter-spacing: 0.05em;
+      color: #0f766e;
+    }
+    .logo span { color: #0f172a; }
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: #475569;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: #0f766e; }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2.5rem 6vw 3rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 3vw, 2.4rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .lead {
+      font-size: 1.02rem;
+      color: #475569;
+      margin-bottom: 1.75rem;
+      max-width: 40rem;
+    }
+
+    .section {
+      background: white;
+      border-radius: 1.25rem;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .section h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .section p {
+      font-size: 0.95rem;
+      color: #475569;
+      margin-bottom: 0.5rem;
+    }
+
+    .section ul {
+      padding-left: 1.1rem;
+      font-size: 0.95rem;
+      color: #1e293b;
+    }
+
+    .section li {
+      margin-bottom: 0.35rem;
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem 1.25rem;
+      margin-top: 0.75rem;
+    }
+
+    label {
+      font-size: 0.85rem;
+      color: #475569;
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.55rem 0.6rem;
+      border-radius: 0.6rem;
+      border: 1px solid #cbd5e1;
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    .btn {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 0.8rem 1.4rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      background: #0f766e;
+      color: white;
+      margin-top: 0.5rem;
+    }
+
+    .btn:hover {
+      background: #14b8a6;
+    }
+
+    small {
+      display: block;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      margin-top: 0.25rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      padding: 1.5rem 6vw 2rem;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 800px) {
+      nav a { margin-left: 0; margin-right: 1rem; }
+      header { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+      form { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Nomadic <span>Adscapes</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="advertisers.html">For Drivers</a>
+      <a href="vendors.html">For Vendors</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Launch a mobile truck ad campaign</h1>
+    <p class="lead">
+      Tell us what you want to promote, where you want to be seen, and how long you
+      want to run. We’ll match you with qualified truck owner-operators already
+      driving in your key markets.
+    </p>
+
+    <section class="section">
+      <h2>How campaigns work</h2>
+      <p>We use existing trucks and local wrap vendors to keep costs lower and reach higher.</p>
+      <ul>
+        <li>Define your target area (city, region, or multi-state routes).</li>
+        <li>Select truck size and number of vehicles to match your budget.</li>
+        <li>Upload your creative or work with us to adapt your design for wraps.</li>
+        <li>Drivers get wrapped locally and drive their normal routes.</li>
+        <li>Mileage and photo check-ins help verify campaign activity.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Request a campaign quote</h2>
+      <p>Fill in a few details and we’ll follow up with a tailored proposal.</p>
+
+      <!-- This form doesn't actually submit anywhere yet.
+           A developer or no-code tool can hook this up later. -->
+      <form>
+        <div>
+          <label for="company">Company / Brand</label>
+          <input id="company" name="company" type="text" placeholder="Your company name" />
+        </div>
+
+        <div>
+          <label for="contact">Contact name</label>
+          <input id="contact" name="contact" type="text" placeholder="Who should we talk to?" />
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" />
+        </div>
+
+        <div>
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" />
+        </div>
+
+        <div>
+          <label for="region">Target region(s)</label>
+          <input id="region" name="region" type="text" placeholder="e.g. Atlanta metro, Southeast US" />
+        </div>
+
+        <div>
+          <label for="trucks">Estimated number of trucks</label>
+          <select id="trucks" name="trucks">
+            <option value="">Select an option</option>
+            <option>1–3 trucks</option>
+            <option>4–10 trucks</option>
+            <option>11–25 trucks</option>
+            <option>26+ trucks</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="duration">Desired campaign duration</label>
+          <select id="duration" name="duration">
+            <option value="">Select duration</option>
+            <option>1–3 months</option>
+            <option>3–6 months</option>
+            <option>6–12 months</option>
+            <option>12+ months</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="budget">Estimated budget range</label>
+          <select id="budget" name="budget">
+            <option value="">Select a range</option>
+            <option>Under $10,000</option>
+            <option>$10,000–$25,000</option>
+            <option>$25,000–$50,000</option>
+            <option>$50,000+</option>
+          </select>
+        </div>
+
+        <div class="full-width">
+          <label for="goal">What’s the main goal of this campaign?</label>
+          <textarea id="goal" name="goal" placeholder="Brand awareness, store launch, event promotion, product launch, etc."></textarea>
+        </div>
+
+        <div class="full-width">
+          <label for="notes">Anything else we should know?</label>
+          <textarea id="notes" name="notes" placeholder="Timing, creative requirements, cities you care most about, etc."></textarea>
+        </div>
+
+        <div class="full-width">
+          <button class="btn" type="submit">Submit campaign request</button>
+          <small>This is a demo form. Your developer can connect it to your CRM or email.</small>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    Nomadic Adscapes &copy; <span id="year"></span>. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
